@@ -1,0 +1,11 @@
+# GitHub (Linguist) no reconoce Jason / AgentSpeak y por defecto trata .asl como
+# "ASL" (ACPI Source Language). Se mapean al lenguaje más parecido: Prolog.
+*.asl    linguist-language=Prolog linguist-detectable=true
+*.mas2j  linguist-language=Prolog linguist-detectable=true
+*.jcm    linguist-language=Prolog linguist-detectable=true
+
+# El entorno y las acciones internas de los agentes están en Java
+*.java   linguist-language=Java
+
+# Final de línea consistente
+* text=auto
